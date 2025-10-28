@@ -1,0 +1,16 @@
+C:\Users\Nicat\Desktop\C#\Exam System\bin\Debug\net8.0-windows\Exam System.exe
+C:\Users\Nicat\Desktop\C#\Exam System\bin\Debug\net8.0-windows\Exam System.deps.json
+C:\Users\Nicat\Desktop\C#\Exam System\bin\Debug\net8.0-windows\Exam System.runtimeconfig.json
+C:\Users\Nicat\Desktop\C#\Exam System\bin\Debug\net8.0-windows\Exam System.dll
+C:\Users\Nicat\Desktop\C#\Exam System\bin\Debug\net8.0-windows\Exam System.pdb
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam_System.Form1.resources
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.dll
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\refint\Exam System.dll
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.pdb
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\Exam System.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\C#\Exam System\obj\Debug\net8.0-windows\ref\Exam System.dll
